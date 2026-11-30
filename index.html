@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khushabu Prajapat — BSc Biotechnology student exploring life science, experiments and technology.">
+  <title>Khushabu Prajapat | Biotechnology Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#031a14;--section:#0b211a;--section-dark:#031a14;--card:#09241c;--card-hover:#0d2c22;--border:#1b3a30;--text:#e7f1eb;--muted:#9ab8ad;--accent:#55cbb1;--accent-strong:#40bda2;--pill:#12372c;--input:#031a14;--shadow:0 16px 40px rgba(0,0,0,.12)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.65;transition:background .25s,color .25s}
+body.light-theme{--bg:#f5faf7;--section:#eaf4ef;--section-dark:#f5faf7;--card:#fff;--card-hover:#f1faf5;--border:#d3e6dc;--text:#18372d;--muted:#56766a;--accent:#159d80;--accent-strong:#10896f;--pill:#dcefe7;--input:#f8fcfa;--shadow:0 16px 40px rgba(15,55,40,.08)}
+a{color:inherit;text-decoration:none}.container{width:min(768px,calc(100% - 48px));margin:0 auto}
+.site-header{height:40px;position:sticky;top:0;z-index:50;background:rgba(3,26,20,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.light-theme .site-header{background:rgba(245,250,247,.94)}
+.nav{height:40px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:14px;color:var(--accent);white-space:nowrap}.brand-mark{font-family:Arial,sans-serif;margin-right:5px}
+.nav-links{display:flex;align-items:center;gap:21px}.nav-links a{font-size:9px;font-weight:600;color:var(--text);opacity:.8;transition:color .2s}.nav-links a:hover{color:var(--accent);opacity:1}
+.theme-toggle,.menu-toggle{border:0;background:transparent;color:var(--text);cursor:pointer}.theme-toggle{width:28px;height:28px;display:grid;place-items:center}.theme-toggle svg{width:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.menu-toggle{display:none}
+.hero{min-height:415px;background:radial-gradient(ellipse at 50% 50%,rgba(17,77,59,.23),transparent 68%),linear-gradient(110deg,#06241a,#032017 55%,#06251b);position:relative;overflow:hidden}
+.light-theme .hero{background:radial-gradient(ellipse at 50% 50%,rgba(75,190,157,.18),transparent 68%),linear-gradient(110deg,#e0f4e9,#edf8f1 55%,#e0f4e9)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.18;background-image:radial-gradient(rgba(83,203,177,.32) .7px,transparent .7px);background-size:14px 14px;mask-image:linear-gradient(90deg,transparent,black 30%,black 80%,transparent)}
+.hero-inner{min-height:415px;display:grid;grid-template-columns:1.25fr .9fr;align-items:center;gap:30px;position:relative}
+.student-pill{display:inline-flex;align-items:center;gap:7px;background:var(--pill);padding:4px 12px;border-radius:30px;font-size:10px;font-weight:600;margin-bottom:17px}
+.hero h1{font-family:"Playfair Display",Georgia,serif;font-size:39px;line-height:1.27;letter-spacing:-.8px;margin-bottom:12px}
+.hero-name{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:3px}.hero-subtitle{font-size:11px;color:var(--muted);margin-bottom:21px}
+.hero-actions{display:flex;gap:9px}.button{height:35px;padding:0 16px;border-radius:22px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font:500 10px "DM Sans",sans-serif;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.button:hover{transform:translateY(-2px)}.button-primary{background:var(--accent);color:#06251d;border:1px solid var(--accent)}.button-primary:hover{background:#71d9c1}.button-outline{border:1px solid var(--accent-strong);color:var(--accent);background:transparent}
+.hero-art{width:100%;max-width:320px;justify-self:end}.hero-art svg{width:100%;overflow:visible}.art-orbit{fill:#12392d;opacity:.8}.art-dot{fill:#347d63}.art-dot-inner{fill:#55cbb1;opacity:.55}.microscope{fill:#55cbb1}.dna path{stroke:#55cbb1;stroke-width:2;fill:none;stroke-linecap:round}.dna-nodes{fill:#55cbb1}.leaf{fill:#54b77f}.leaf-vein{stroke:#0c503c;stroke-width:2;fill:none}
+.section{padding:72px 0}.about-section{background:var(--section-dark)}.alternate-section{background:var(--section)}.skills-section,.projects-section{background:var(--section-dark)}.contact-section{background:var(--section)}
+.eyebrow{font-size:10px;letter-spacing:.5px;font-weight:700;color:var(--accent);margin-bottom:3px}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:24px;line-height:1.35;letter-spacing:-.35px;margin-bottom:22px}
+.about-grid{display:grid;grid-template-columns:1.8fr 1fr;gap:35px;align-items:center}.about-text p{font-size:11px;color:var(--text);line-height:1.8;margin-bottom:9px}
+.looking-card,.education-card,.info-card,.subject-card,.contact-form{background:var(--card);border:1px solid var(--border);border-radius:17px;box-shadow:var(--shadow)}
+.looking-card{padding:16px}.looking-card h3{font-size:10px;color:var(--accent);font-weight:600;margin-bottom:5px}.looking-card p{font-size:10px;color:var(--muted);line-height:1.6}
+.education-card{display:flex;align-items:center;gap:14px;padding:16px;min-height:89px}.round-icon,.subject-icon{width:38px;height:38px;border-radius:50%;background:var(--pill);display:grid;place-items:center;color:var(--accent);flex-shrink:0}
+.round-icon svg{width:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.education-card h3,.info-card h3,.subject-card h3{font-family:"Playfair Display",Georgia,serif;font-size:14px;line-height:1.4;margin-bottom:1px}.education-card p{font-size:10px;color:var(--muted)}.date-text{display:block;color:var(--accent);font-size:9px;margin-top:4px}
+.card-grid{display:grid;gap:15px}.three-col{grid-template-columns:repeat(3,1fr)}.four-col{grid-template-columns:repeat(4,1fr)}.two-col{grid-template-columns:repeat(2,1fr)}
+.info-card{padding:16px;transition:transform .2s,border-color .2s}.info-card:hover,.subject-card:hover{transform:translateY(-3px);border-color:rgba(85,203,177,.55)}
+.line-icon{color:var(--accent);height:25px;margin-bottom:5px}.line-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.skill-card{min-height:183px}.skill-card h3{font-size:14px;margin-bottom:9px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}.tags span{font-size:8px;color:var(--text);background:var(--pill);padding:3px 8px;border-radius:20px;line-height:1.5}
+.subject-card{min-height:98px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:13px 8px;transition:transform .2s,border-color .2s}
+.subject-icon{width:37px;height:37px;font-size:17px}.subject-card h3{font-family:"DM Sans",sans-serif;font-size:10px;font-weight:600;text-align:center}
+.section-intro{font-size:10px;color:var(--muted);margin-top:-13px;margin-bottom:20px}
+.project-card{min-height:200px;display:flex;flex-direction:column;align-items:flex-start}.project-type{font-size:8px;font-weight:700;color:var(--accent);margin-bottom:3px}.project-card h3{font-size:16px;margin-bottom:5px}.project-card>p:not(.project-type){font-size:10px;color:var(--text);line-height:1.75;margin-bottom:12px}
+.guide-link{border:0;border-top:1px solid var(--border);background:transparent;color:var(--accent);font:500 9px "DM Sans",sans-serif;text-align:left;width:100%;padding-top:10px;margin-top:auto;cursor:pointer}.guide-link span{font-size:12px;margin-right:5px}.guide-link:hover{color:var(--text)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.contact-copy{padding-top:0}.contact-copy>p{font-size:11px;line-height:1.7;margin-bottom:14px}.contact-link{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:10px;font-weight:500;margin:12px 0}.contact-link span{font-size:14px;font-weight:700;min-width:13px}
+.contact-form{padding:16px;display:flex;flex-direction:column;gap:6px}.contact-form label{font-size:9px;font-weight:600;margin-top:1px}.contact-form label span{color:#ff6e6e}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid var(--border);background:var(--input);color:var(--text);border-radius:14px;padding:9px 12px;font:11px "DM Sans",sans-serif;outline:none;transition:border-color .2s}
+.contact-form input{height:34px}.contact-form textarea{resize:vertical;min-height:96px}.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent)}
+.submit-button{width:100%;margin-top:9px;height:33px}.form-note{font-size:9px;color:var(--accent);min-height:12px}
+.site-footer{min-height:54px;background:var(--bg);border-top:1px solid var(--border);display:grid;place-items:center;padding:15px 20px}.site-footer p{font-size:9px;color:var(--muted);text-align:center}
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;place-items:center;padding:20px;z-index:100}.modal-backdrop.open{display:grid}.guide-modal{width:min(420px,100%);background:var(--section);border:1px solid var(--border);border-radius:18px;padding:25px;position:relative;box-shadow:0 25px 80px rgba(0,0,0,.35)}.guide-modal h2{font-size:21px;margin-bottom:8px}.guide-modal>p:not(.eyebrow){font-size:11px;color:var(--muted)}.modal-close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:var(--text);font-size:25px;cursor:pointer}.guide-suggestions{display:grid;gap:8px;margin:17px 0}.guide-suggestions button{border:1px solid var(--border);background:var(--card);color:var(--text);padding:10px 12px;text-align:left;border-radius:10px;font:10px "DM Sans",sans-serif;cursor:pointer}.guide-suggestions button:hover{border-color:var(--accent)}.modal-disclaimer{font-size:9px!important}
+@media(min-width:1100px){.container{width:min(768px,calc(100% - 48px))}.hero-inner{min-height:415px}}
+@media(max-width:700px){.container{width:min(100% - 36px,560px)}.nav{gap:10px}.menu-toggle{display:flex;flex-direction:column;gap:4px;margin-left:auto;padding:6px}.menu-toggle span{width:18px;height:1.5px;background:var(--text);display:block}.nav-links{display:none;position:absolute;top:40px;left:0;right:0;background:var(--section);padding:15px 22px 18px;border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start;gap:13px}.nav-links.open{display:flex}.nav-links a{font-size:12px}.theme-toggle{margin-left:0}.hero-inner{grid-template-columns:1fr;gap:0;padding-top:60px;padding-bottom:38px;min-height:auto}.hero-copy{z-index:1}.hero h1{font-size:36px}.hero-art{width:210px;max-width:65%;justify-self:center;margin-top:12px}.section{padding:55px 0}.about-grid,.contact-grid{grid-template-columns:1fr;gap:18px}.looking-card{max-width:100%}.three-col{grid-template-columns:1fr 1fr}.four-col{grid-template-columns:1fr 1fr}.two-col{grid-template-columns:1fr}.skill-card{min-height:160px}.project-card{min-height:190px}.contact-form{margin-top:5px}}
+@media(max-width:420px){.container{width:calc(100% - 32px)}h2{font-size:22px}.hero h1{font-size:33px}.three-col{grid-template-columns:1fr}.skill-card{min-height:auto}.subject-card{min-height:90px}.hero-actions{flex-wrap:wrap}.education-card{padding:14px}.site-footer p{font-size:8px}}
+
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">✣</span> Khushabu</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning &amp; Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch color theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="student-pill"><span>♧</span> First-Year BSc Biotechnology Student</span>
+          <h1>Growing through<br>curiosity.</h1>
+          <p class="hero-name">Khushabu Prajapat</p>
+          <p class="hero-subtitle">Exploring the science of life, one experiment at a time</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View My Work <span>→</span></a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Microscope and DNA illustration">
+          <svg viewBox="0 0 360 330" role="img" aria-hidden="true">
+            <circle class="art-orbit" cx="178" cy="165" r="139"/>
+            <circle class="art-dot dot-one" cx="75" cy="47" r="20"/>
+            <circle class="art-dot-inner" cx="75" cy="47" r="6"/>
+            <circle class="art-dot dot-two" cx="48" cy="162" r="12"/>
+            <circle class="art-dot-inner" cx="48" cy="162" r="4"/>
+            <circle class="art-dot dot-three" cx="305" cy="285" r="17"/>
+            <circle class="art-dot-inner" cx="305" cy="285" r="5"/>
+            <g class="microscope">
+              <path d="M103 87l28-17 48 83-28 17z"/>
+              <path d="M98 79l30-17 11 19-30 17z"/>
+              <path d="M157 150c24 18 27 49 10 70-10 13-25 20-42 20h-8v-22h8c17 0 27-18 18-33l-7-12z"/>
+              <path d="M117 238h73v16h-73z"/>
+              <path d="M143 254v27h-14v-27z"/>
+              <path d="M94 281h108c9 0 14 6 14 13H80c0-7 5-13 14-13z"/>
+            </g>
+            <g class="dna">
+              <path d="M252 38c-48 35-48 75 0 110s48 75 0 110"/>
+              <path d="M292 38c-48 35-48 75 0 110s48 75 0 110"/>
+              <path d="M252 38h40M235 58h74M225 82h94M225 106h94M235 130h74M252 148h40M252 178h40M235 196h74M225 220h94M225 244h94M235 266h74"/>
+              <g class="dna-nodes"><circle cx="252" cy="38" r="5"/><circle cx="292" cy="38" r="5"/><circle cx="235" cy="58" r="5"/><circle cx="309" cy="58" r="5"/><circle cx="225" cy="82" r="5"/><circle cx="319" cy="82" r="5"/><circle cx="225" cy="106" r="5"/><circle cx="319" cy="106" r="5"/><circle cx="235" cy="130" r="5"/><circle cx="309" cy="130" r="5"/><circle cx="252" cy="148" r="5"/><circle cx="292" cy="148" r="5"/><circle cx="252" cy="178" r="5"/><circle cx="292" cy="178" r="5"/><circle cx="235" cy="196" r="5"/><circle cx="309" cy="196" r="5"/><circle cx="225" cy="220" r="5"/><circle cx="319" cy="220" r="5"/><circle cx="225" cy="244" r="5"/><circle cx="319" cy="244" r="5"/><circle cx="235" cy="266" r="5"/><circle cx="309" cy="266" r="5"/></g>
+            </g>
+            <path class="leaf" d="M210 286c22-28 48-37 72-31-13 25-38 39-72 31z"/>
+            <path class="leaf-vein" d="M215 286l57-28"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <p class="eyebrow">ABOUT</p>
+        <h2>Hello, I'm Khushabu</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am a first-year BSc Biotechnology student. I am building my knowledge of science and looking for opportunities to learn and grow.</p>
+            <p>I'm at the beginning of my journey, staying curious, asking questions, and finding joy in the small details that make life science so fascinating.</p>
+          </div>
+          <aside class="looking-card">
+            <h3>Currently looking for</h3>
+            <p>Internships, training programs and learning opportunities.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alternate-section" id="education">
+      <div class="container">
+        <p class="eyebrow">EDUCATION</p>
+        <h2>Where I'm learning</h2>
+        <article class="education-card">
+          <div class="round-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5 12 4l9.5 5.5L12 15 2.5 9.5Z"/><path d="M6 12v5c3.7 2.7 8.3 2.7 12 0v-5M21.5 10v6"/></svg>
+          </div>
+          <div>
+            <h3>BSc Biotechnology — First Year</h3>
+            <p>JECRC, Jaipur</p>
+            <span class="date-text">2026 – 2030</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="eyebrow">SKILLS</p>
+        <h2>What I can do</h2>
+        <div class="card-grid three-col">
+          <article class="info-card skill-card">
+            <div class="line-icon"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8"/></svg></div>
+            <h3>Lab Skills</h3>
+            <div class="tags"><span>Basic microscope handling</span><span>Slide preparation</span><span>Solution preparation</span><span>Lab safety</span><span>Observation</span><span>Record keeping</span></div>
+          </article>
+          <article class="info-card skill-card">
+            <div class="line-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8m-4-4v4"/></svg></div>
+            <h3>Computer Skills</h3>
+            <div class="tags"><span>Basic MS Word</span><span>Basic PowerPoint</span><span>Internet research</span><span>Email use</span><span>Google Docs</span><span>Simple data entry</span></div>
+          </article>
+          <article class="info-card skill-card">
+            <div class="line-icon"><svg viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM17 11a4 4 0 0 0 0-8m4 17v-1.5a4 4 0 0 0-3-3.87"/></svg></div>
+            <h3>Personal Skills</h3>
+            <div class="tags"><span>Communication</span><span>Teamwork</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alternate-section" id="learning">
+      <div class="container">
+        <p class="eyebrow">LEARNING &amp; INTERESTS</p>
+        <h2>Subjects I'm exploring</h2>
+        <div class="card-grid four-col subject-grid">
+          <article class="subject-card"><div class="subject-icon">⚛</div><h3>Cell Biology</h3></article>
+          <article class="subject-card"><div class="subject-icon">♧</div><h3>Cell Biology Lab</h3></article>
+          <article class="subject-card"><div class="subject-icon">♜</div><h3>Biochemistry</h3></article>
+          <article class="subject-card"><div class="subject-icon">♧</div><h3>Biochemistry Lab</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">PROJECTS &amp; ACTIVITIES</p>
+        <h2>Learning projects</h2>
+        <p class="section-intro">Beginner-friendly projects I'm using to learn and explore new topics.</p>
+        <div class="card-grid two-col">
+          <article class="info-card project-card">
+            <div class="line-icon"><svg viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 2v14"/></svg></div>
+            <p class="project-type">BIOTECHNOLOGY / LEARNING PROJECT</p>
+            <h3>Biotech Explained</h3>
+            <p>A simple introduction to biotechnology, covering how biology and technology come together to understand living systems and create useful solutions.</p>
+            <button class="guide-link" data-topic="Biotech Explained"><span>✣</span> Ask the AI guide</button>
+          </article>
+          <article class="info-card project-card">
+            <div class="line-icon"><svg viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20M8 2v14"/></svg></div>
+            <p class="project-type">HEALTHCARE TECHNOLOGY / LEARNING PROJECT</p>
+            <h3>AI in Healthcare</h3>
+            <p>An exploration of how artificial intelligence can support healthcare through areas such as medical data analysis, early detection, and patient care.</p>
+            <button class="guide-link" data-topic="AI in Healthcare"><span>✣</span> Ask the AI guide</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Open to possibilities.</h2>
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p>I'd love to hear about internships, training programs, or learning opportunities.</p>
+            <a class="contact-link" href="mailto:khushbuprajapt75@gmail.com"><span>✉</span> khushbuprajapt75@gmail.com</a>
+            <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><span>in</span> View my LinkedIn profile</a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label for="name">Name <span>*</span></label>
+            <input id="name" name="name" type="text" required>
+            <label for="email">Email <span>*</span></label>
+            <input id="email" name="email" type="email" required>
+            <label for="message">Message <span>*</span></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button class="button button-primary submit-button" type="submit">Send Message</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Khushabu Prajapat · BSc Biotechnology, JECRC Jaipur</p>
+  </footer>
+
+  <div class="modal-backdrop" id="guideModal" aria-hidden="true">
+    <section class="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close guide">×</button>
+      <p class="eyebrow">LEARNING GUIDE</p>
+      <h2 id="guideTitle">Ask the AI guide</h2>
+      <p id="guideDescription">Choose a topic and start exploring the basics.</p>
+      <div class="guide-suggestions" id="guideSuggestions"></div>
+      <p class="modal-disclaimer">This is a simple on-page learning guide demo. It does not connect to an external AI service.</p>
+    </section>
+  </div>
+
+  <script>
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+const themeToggle = document.getElementById("themeToggle");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("light-theme");
+  const light = document.body.classList.contains("light-theme");
+  themeToggle.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+});
+
+const modal = document.getElementById("guideModal");
+const modalTitle = document.getElementById("guideTitle");
+const modalDescription = document.getElementById("guideDescription");
+const suggestions = document.getElementById("guideSuggestions");
+const closeModal = () => {
+  modal.classList.remove("open");
+  modal.setAttribute("aria-hidden", "true");
+};
+
+document.querySelectorAll(".guide-link").forEach(button => {
+  button.addEventListener("click", () => {
+    const topic = button.dataset.topic;
+    modalTitle.textContent = topic;
+    modalDescription.textContent = `A few starting points to explore ${topic}:`;
+    const topics = topic === "AI in Healthcare"
+      ? ["How is AI used to analyse medical images?", "What is early disease detection?", "How can AI support patient care?"]
+      : ["What does biotechnology mean?", "Where is biotechnology used in everyday life?", "How do biology and technology work together?"];
+    suggestions.replaceChildren();
+    topics.forEach(item => {
+      const option = document.createElement("button");
+      option.type = "button";
+      option.textContent = item;
+      option.addEventListener("click", () => {
+        modalDescription.textContent = item + " Start by reading an introductory article, noting key terms, and writing a short explanation in your own words.";
+      });
+      suggestions.appendChild(option);
+    });
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+  });
+});
+
+document.getElementById("modalClose").addEventListener("click", closeModal);
+modal.addEventListener("click", event => {
+  if (event.target === modal) closeModal();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeModal();
+});
+
+document.getElementById("contactForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const name = form.elements.name.value.trim();
+  const email = form.elements.email.value.trim();
+  const message = form.elements.message.value.trim();
+  const subject = encodeURIComponent(`Portfolio message from ${name}`);
+  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+  document.getElementById("formNote").textContent = "Opening your email app to send the message…";
+  window.location.href = `mailto:khushbuprajapt75@gmail.com?subject=${subject}&body=${body}`;
+});
+
+  </script>
+</body>
+</html>
